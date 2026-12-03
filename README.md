@@ -17,7 +17,7 @@ API REST de um **catálogo de livros** feita com Node.js, Express.js e SQLite. E
 ## Instalação
 
 ```bash
-git clone https://github.com/<seu-usuario>/api-livros-express.git
+git clone https://github.com/thallyson-ryan/api-livros-express.git
 cd api-livros-express
 npm install
 ```
