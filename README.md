@@ -22,6 +22,8 @@ cd api-livros-express
 npm install
 ```
 
+> O arquivo `.npmrc` contém `ignore-scripts=true`. O `better-sqlite3` já traz os binários prontos para Windows, Linux e macOS, então isso evita que o npm tente recompilá-lo (o que exigiria Python e ferramentas de compilação C++ instaladas).
+
 ## Execução
 
 ```bash
